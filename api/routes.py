@@ -18,6 +18,9 @@ main_router = NinjaAPI(
     renderer=PrettyJSON(),
     servers=[
         dict(
+            url='https://hexproof.taxiera.dev',
+            description='Taxiera production server for the Hexproof API.'),
+        dict(
             url='https://api.hexproof.io',
             description='Official production server for the Hexproof API.'),
         dict(

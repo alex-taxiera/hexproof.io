@@ -22,7 +22,7 @@ dependencies = [
     "yarl~=1.9.3",
     "django-ninja~=1.5.3",
     "python-dotenv~=1.0.0",
-    "hexproof==0.4.0",
+    "hexproof==0.4.1",
     "click~=8.1.7",
     "psycopg2-binary~=2.9.9",
     "django-environ~=0.11.2",

@@ -495,7 +495,7 @@ wheels = [
 
 [[package]]
 name = "hexproof"
-version = "0.4.0"
+version = "0.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -510,9 +510,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/02/55/ade1ea57886462e06bf479cc37516580e4b6f6252e071ec628d994b769cd/hexproof-0.4.0.tar.gz", hash = "sha256:81906a1a28d840571058d439d8c5731428dc63db717fa305c6af531787e3ad99", size = 165968, upload-time = "2026-01-24T02:02:04.633Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/88/42/99b1ace37f16606062cde717c44f59cafad6fe953394771b743cea07da46/hexproof-0.4.1.tar.gz", hash = "sha256:68938b05b4dc07602e7cd99b9c8da9886ad0fd7e70723fb9f17e8e04416c217e", size = 191470, upload-time = "2026-02-08T00:57:31.661Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8a/27/428893405017b9a9c23fabe555d96cfaf065c827688f5d09f27ac9230b22/hexproof-0.4.0-py3-none-any.whl", hash = "sha256:59d8b9f9457350f1799fa68c2d0594d4be57fe72d0456a655259e27812bc6aeb", size = 64511, upload-time = "2026-01-24T02:02:06.006Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/72/02b639206adc6dbd0d2f07d099f52a82528f530875abc9a29b753573631a/hexproof-0.4.1-py3-none-any.whl", hash = "sha256:e38b27aedfd9bb41d5aa19a5a87ef48191e3866502d0f4c7dccd8c661da0bafa", size = 65280, upload-time = "2026-02-08T00:57:32.532Z" },
 ]
 
 [[package]]
@@ -553,7 +553,7 @@ requires-dist = [
     { name = "django-cors-headers", specifier = ">=4.3,<5" },
     { name = "django-environ", specifier = "~=0.11.2" },
     { name = "django-ninja", specifier = "~=1.5.3" },
-    { name = "hexproof", specifier = "==0.4.0" },
+    { name = "hexproof", specifier = "==0.4.1" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.9,<2" },
     { name = "psycopg2-binary", specifier = "~=2.9.9" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.1,<9" },

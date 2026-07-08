@@ -26,12 +26,14 @@ COPY --from=builder /app /app
 ENV PATH="/app/.venv/bin:$PATH"
 WORKDIR /app
 
-# Update, install and configure system dependencies, move and format entrypoint
+# Update, install and configure system dependencies, move and format entrypoints
 RUN set -eux; \
-	apt-get update && apt-get install -y --no-install-recommends dos2unix; \
-    mv /app/docker/entrypoint.sh /app/entrypoint.sh;  \
+	apt-get update && apt-get install -y --no-install-recommends dos2unix cron; \
+    mv /app/docker/entrypoint.sh /app/entrypoint.sh; \
+    mv /app/docker/cron-entrypoint.sh /app/cron-entrypoint.sh; \
     rm -rd docker; \
-    chmod +x /app/entrypoint.sh && dos2unix /app/entrypoint.sh; \
+    chmod +x /app/entrypoint.sh /app/cron-entrypoint.sh; \
+    dos2unix /app/entrypoint.sh /app/cron-entrypoint.sh; \
     apt-get purge -y dos2unix; \
 	rm -rf /var/lib/apt/lists/*
 
